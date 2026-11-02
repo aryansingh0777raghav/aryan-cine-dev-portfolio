@@ -415,6 +415,43 @@ export default function Projects({ viewMode }: ProjectsProps) {
       ]
     },
     {
+      title: "ArBattery",
+      isMajor: true,
+      category: "Android Application / IoT & Hardware Integration",
+      tech: "Kotlin 1.9+, Jetpack Compose, Material 3, Bluetooth GATT, Ktor Server, Room DB, Glance",
+      image: "/images/arbattery.png",
+      desc: "Universal device battery monitor and local telemetry hub for Android. Enables real-time battery and charging status monitoring across smartwatches, secondary tablets, and accessories from a single central smartphone dashboard. Engineered on strict local-first and privacy-first principles using Bluetooth Low Energy (BLE GATT) and encrypted local Wi-Fi with zero cloud dependencies.",
+      github: "https://github.com/aryansingh0777raghav/ArBattery",
+      tagline: "Universal Device Battery Monitor & Local Telemetry Hub",
+      coreVision: "ArBattery is a native Android utility ecosystem created to solve multi-device battery fragmentation: monitoring the battery levels and charging states of nearby smartwatches, secondary tablets, and accessories from a single central smartphone dashboard. The application is engineered on strict local-first and privacy-first principles: no user accounts, registration, or logins required; zero cloud servers or telemetry collection; and all hardware communication occurring directly over Bluetooth Low Energy (BLE) or encrypted local Wi-Fi with genuine hardware telemetry.",
+      metrics: [
+        { label: "100% Local-First", desc: "Zero cloud servers or remote tracking; all telemetry stays on-device over BLE and encrypted local LAN." },
+        { label: "14 Decoupled Modules", desc: "Clean modular Gradle architecture separating Hub (:app), Companion (:companion), Core drivers, and Feature layers." },
+        { label: "0x180F GATT Standard", desc: "Direct Bluetooth SIG Battery Service discovery and live characteristic telemetry with built-in diagnostic tools." },
+        { label: "3 Glance Widgets", desc: "Battery-conservative home screen widgets (2x1, 4x2, 4x3) powered by Jetpack Glance and WorkManager sync." }
+      ],
+      techStack: [
+        { name: "Kotlin 1.9+ & Jetpack Compose", desc: "Powers the declarative UI with Material 3 styling and custom Samsung One UI inspired design components." },
+        { name: "Bluetooth Low Energy & GATT", desc: "Native BluetoothLeScanner and BluetoothGatt callback pipelines auto-connecting to UUID 0x180F Battery Services and 0x2A19 level characteristics." },
+        { name: "Embedded Ktor Server & Client", desc: "High-performance local HTTP server (port 8443) enabling authenticated QR code & 6-digit numeric PIN companion pairing." },
+        { name: "Cellular CLAT / RFC 7335 Filter", desc: "Custom network interface filter in NetworkUtils isolating genuine local Wi-Fi subnets from mobile carrier 192.0.0.x interfaces." },
+        { name: "Room Database & DataStore", desc: "Local-first persistence for device registrations, telemetry history logs, and configurable low-battery alert thresholds." },
+        { name: "Jetpack Glance & WorkManager", desc: "Multi-size Android home screen widgets (2x1, 4x2, 4x3) updated via battery-efficient periodic background workers." }
+      ],
+      features: [
+        { title: "1. 14-Module Decoupled Architecture", desc: "Modular architecture separating Hub (:app), Tablet Companion (:companion), Core infrastructure (:core:bluetooth, :core:network, :core:database, :core:common, :core:designsystem, :core:device), and Feature modules (:feature:dashboard, :feature:discovery, :feature:pairing, :feature:device_details, :feature:history, :feature:settings, :widget)." },
+        { title: "2. BLE GATT Battery Service & Diagnostic Tool", desc: "Native BluetoothLeScanner and BluetoothGatt pipelines auto-reading standard SIG Battery Service (UUID 0x180F) and Level Characteristic (UUID 0x2A19), plus deep GATT diagnostics tested with wearables like Hammer Ace." },
+        { title: "3. Local Wi-Fi Pairing with RFC 7335 Carrier Filtering", desc: "Embedded Ktor server (port 8443) on primary phone with QR/PIN pairing. Solved cellular interface routing bugs by engineering custom CLAT (RFC 7335 / rmnet) filtering to prioritize real Wi-Fi LAN subnets." },
+        { title: "4. Multi-Form Factor Jetpack Glance Widgets", desc: "Native Android home screen widgets in Compact (2x1), Multi-device (4x2), and Detailed (4x3) layouts with WorkManager periodic sync to conserve device battery." },
+        { title: "5. Local Historical Analytics & Threshold Alerts", desc: "Stores battery discharge curves and charging cycle timestamps in local Room DB with background notifications when any paired device drops below configurable thresholds." },
+        { title: "6. Multi-Platform Hardware Compatibility", desc: "Tested and verified across Samsung Galaxy A36 5G (Hub), Samsung Galaxy Tab A 8.0 (Companion), Hammer Ace Smartwatch (BLE GATT), and Windows 11 desktop nodes." }
+      ],
+      links: [
+        { label: "GitHub Repository", url: "https://github.com/aryansingh0777raghav/ArBattery" },
+        { label: "Hub & Companion Source", url: "https://github.com/aryansingh0777raghav/ArBattery" }
+      ]
+    },
+    {
       title: "ArVerse OS",
       isMajor: true,
       category: "Web OS & Virtual Environment",
