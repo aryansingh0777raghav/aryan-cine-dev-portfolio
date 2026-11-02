@@ -452,6 +452,47 @@ export default function Projects({ viewMode }: ProjectsProps) {
       ]
     },
     {
+      title: "VOLTAR",
+      isMajor: true,
+      category: "Native Android • Battery Diagnostics • Systems Engineering",
+      tech: "Kotlin 2.0, Jetpack Compose, Material 3, Clean Architecture + MVVM, Room DB, WorkManager, Canvas Charts",
+      image: "/images/voltar.png",
+      desc: "Engineered a production-quality, local-first Android battery intelligence platform designed to eliminate fabricated battery health percentages common in commercial utility apps. VOLTAR computes genuine battery wear through repeated differential charge integrals (ΔQ / ΔSoC) with strict thermal bounding (10°C–45°C) and noise rejection. Features an Apple-inspired glassmorphic design system in Jetpack Compose, dynamic circular health gauges, real-time Charging Lab telemetry (V × I wattage), and multi-day progressive analysis (24h / 7d / 14d milestones).",
+      link: "https://github.com/aryansingh0777raghav/VOLTAR/releases/latest",
+      github: "https://github.com/aryansingh0777raghav/VOLTAR",
+      role: "Platform Architect & Lead Engineer (Aryan Singh)",
+      year: "2026",
+      tagline: "Real Battery Intelligence. No Fake Numbers.",
+      coreVision: "VOLTAR was engineered to restore scientific integrity to Android battery telemetry. Unlike commercial utilities that hallucinate battery health through arbitrary percentages and aggressive ad tracking, VOLTAR functions as an uncompromising, local-first systems laboratory. Operating entirely offline without root privileges, it records raw hardware coulomb charge counters, evaluates differential charge integrals (ΔQ / ΔSoC) strictly within stable 10°C–45°C thermal windows, and presents live laboratory telemetry through an Apple-grade glassmorphic interface.",
+      metrics: [
+        { label: "ΔQ / ΔSoC Integral", desc: "Mathematical wear estimation via Coulomb counter integration with strict 10°C–45°C thermal noise filtering." },
+        { label: "Zero Root • 100% Offline", desc: "Private local Room SQLite database with zero analytics, telemetry tracking, or external network requests." },
+        { label: "12.9 MB Production APK", desc: "ProGuard & R8 whole-program optimization achieving an ultra-lean footprint with zero bloat." },
+        { label: "3 Persistent Themes", desc: "Apple-grade Light (#F5F6F8), Obsidian Dark (#080808), and dynamic system-synchronized theme engine." }
+      ],
+      techStack: [
+        { name: "Kotlin 2.0 & Jetpack Compose", desc: "Declarative UI layer engineered with Apple-inspired glassmorphism, dynamic circular health gauges, and 120 FPS fluid transitions." },
+        { name: "Clean Architecture + MVVM", desc: "Strict domain layer isolation, reactive StateFlow & Coroutines streams, and testable repository abstractions." },
+        { name: "Charge Counter Integral (ΔQ / ΔSoC)", desc: "Physics-grounded capacity algorithm using hardware charge counters with noise rejection and thermal window bounding." },
+        { name: "Local Room SQLite & DataStore", desc: "Zero-telemetry persistence storing individual charging sessions, voltage curves, and persistent user configuration." },
+        { name: "Android WorkManager", desc: "Battery-efficient background scheduler sampling hardware telemetry and health progression without CPU wake-locks." },
+        { name: "Charging Lab & Custom Canvas", desc: "Sub-second real-time wattage (V × I) rendering and dynamic charging curves drawn via low-overhead Compose Canvas." }
+      ],
+      features: [
+        { title: "1. Authentic Mathematical Wear Estimation (ΔQ / ΔSoC)", desc: "Eliminates fabricated percentages common in utility apps by integrating hardware Coulomb counters (ΔQ) across precise state-of-charge intervals (ΔSoC) under strict 10°C–45°C thermal constraints." },
+        { title: "2. Real-Time Charging Lab Telemetry", desc: "Live sub-second wattage (V × I) calculation, charging protocol identification (AC Fast / Standard / Wireless), temperature threshold alerts, and instant voltage stabilization metrics." },
+        { title: "3. Progressive Multi-Day Health Confidence Analysis", desc: "Progresses through 24-hour, 7-day, 14-day, and 30-day confidence milestones to build mathematically verified health indices rather than guessing on initial launch." },
+        { title: "4. Apple-Grade Light & Obsidian Dark Glassmorphism", desc: "Bespoke design system featuring Apple-grade Light theme (default #F5F6F8), Obsidian Dark (#080808), high-contrast accessibility, and fluid circular health gauges." },
+        { title: "5. Zero Root Required & 100% Offline Sovereignty", desc: "Reads standard Android hardware APIs without requiring root exploits or intrusive permissions; zero cloud telemetry ensures 100% sovereign user data." },
+        { title: "6. Production Engineering & 12.9 MB Footprint", desc: "Heavily optimized via ProGuard and R8 whole-program optimization, dead code elimination, and vector asset rasterization to deliver a lightweight 12.9 MB APK." }
+      ],
+      links: [
+        { label: "View on GitHub", url: "https://github.com/aryansingh0777raghav/VOLTAR" },
+        { label: "Download Production APK (v1.0.0)", url: "https://github.com/aryansingh0777raghav/VOLTAR/releases/latest" },
+        { label: "Technical Whitepaper / Architecture", url: "https://github.com/aryansingh0777raghav/VOLTAR#readme" }
+      ]
+    },
+    {
       title: "ArVerse OS",
       isMajor: true,
       category: "Web OS & Virtual Environment",
@@ -825,7 +866,7 @@ export default function Projects({ viewMode }: ProjectsProps) {
     if (viewMode === 'tech') {
       return [
         { id: 'all' as const, label: `All Tech (${aiProjects.length + webProjects.length + flagshipProjects.length})` },
-        { id: 'ai' as const, label: `AI Systems (${aiProjects.length + 1})` },
+        { id: 'ai' as const, label: `Mobile & Systems (${aiProjects.length + 1})` },
         { id: 'web' as const, label: `Web Apps (${webProjects.length + 1})` }
       ];
     }
@@ -837,7 +878,7 @@ export default function Projects({ viewMode }: ProjectsProps) {
     }
     return [
       { id: 'all' as const, label: `All (${aiProjects.length + webProjects.length + filmProjects.length + flagshipProjects.length})` },
-      { id: 'ai' as const, label: `AI Systems (${aiProjects.length + 1})` },
+      { id: 'ai' as const, label: `Mobile & Systems (${aiProjects.length + 1})` },
       { id: 'web' as const, label: `Web Apps (${webProjects.length + 1})` },
       { id: 'film' as const, label: `Cinema (${filmProjects.length})` }
     ];
@@ -1066,20 +1107,20 @@ export default function Projects({ viewMode }: ProjectsProps) {
           </div>
         )}
 
-        {/* 💻 Cluster 1: AI Systems & Developer Tooling */}
+        {/* 💻 Cluster 1: Mobile & Systems Engineering • AI Tooling */}
         {(viewMode === 'tech' || viewMode === 'both' || viewMode === null) && 
          (activeCategory === 'all' || activeCategory === 'ai') && 
          filteredMajorAI.length > 0 && (
           <div className="mb-24">
             <div className="flex items-center gap-3 mb-6">
               <span className="text-xs font-mono font-bold text-neutral-400 uppercase tracking-wider">
-                Cluster 01 // Core AI Systems ({filteredMajorAI.length})
+                Cluster 01 // Mobile & Systems Engineering ({filteredMajorAI.length})
               </span>
               <div className="h-px bg-neutral-200 flex-1" />
             </div>
 
             <h3 className="text-xl sm:text-3xl font-black text-neutral-950 mb-8 tracking-tight">
-              AI Systems & Developer Tooling
+              Mobile & Systems Engineering • Core AI
             </h3>
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
