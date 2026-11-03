@@ -7,6 +7,7 @@ import Statement from './components/Statement';
 import Pillars from './components/Pillars';
 import About from './components/About';
 import Projects from './components/Projects';
+import Releases from './components/Releases';
 import Timeline from './components/Timeline';
 import Certifications from './components/Certifications';
 import Skills from './components/Skills';
@@ -134,6 +135,11 @@ export default function App() {
 
             {/* 004 // Projects & Flagship ArKTest Beta Showcase */}
             <Projects viewMode={viewMode} />
+
+            {/* 004.5 // Live Platforms & Native Android APK Hub */}
+            {(viewMode === 'tech' || viewMode === 'both') && (
+              <Releases viewMode={viewMode} />
+            )}
 
             {/* 005 // Trajectory & Milestones Timeline */}
             <Timeline viewMode={viewMode} />

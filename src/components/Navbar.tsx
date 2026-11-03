@@ -15,12 +15,14 @@ export default function Navbar({ viewMode, setViewMode }: NavbarProps) {
   const getSubItems = () => {
     if (viewMode === 'tech') {
       return [
+        { name: '⚡ All APKs & Live Apps Hub', href: '#releases' },
+        { name: 'VOLTAR (Battery Platform)', href: '#projects' },
         { name: 'ArKTest Beta (Flagship)', href: '#projects' },
         { name: 'ArCV (Resume Intelligence)', href: '#projects' },
         { name: 'CarHari (Automotive)', href: '#projects' },
         { name: 'VnishAr (Realtime)', href: '#projects' },
-        { name: 'ArVerse OS', href: '#projects' },
-        { name: 'Certilink (Verification)', href: '#projects' }
+        { name: 'ArBattery (IoT Hub)', href: '#projects' },
+        { name: 'ArType (Android Assistant)', href: '#projects' }
       ];
     }
     if (viewMode === 'filmmaking') {
@@ -31,6 +33,8 @@ export default function Navbar({ viewMode, setViewMode }: NavbarProps) {
       ];
     }
     return [
+      { name: '⚡ All APKs & Live Apps Hub', href: '#releases' },
+      { name: 'VOLTAR (Battery Platform)', href: '#projects' },
       { name: 'ArKTest Beta (Flagship)', href: '#projects' },
       { name: 'ArCV (Resume Intelligence)', href: '#projects' },
       { name: 'CarHari (Automotive)', href: '#projects' },
@@ -39,19 +43,40 @@ export default function Navbar({ viewMode, setViewMode }: NavbarProps) {
     ];
   };
 
-  const navLinks = [
-    { name: 'Overview', href: '#home' },
-    { name: viewMode === 'filmmaking' ? 'Craft' : 'Pillars', href: '#pillars' },
-    { 
-      name: viewMode === 'filmmaking' ? 'Films' : 'Projects', 
-      href: '#projects',
-      hasDropdown: true,
-      subItems: getSubItems()
-    },
-    { name: 'Timeline', href: '#timeline' },
-    { name: viewMode === 'filmmaking' ? 'Press' : 'Credentials', href: '#certifications' },
-    { name: 'Journal', href: '#feed' },
-  ];
+  const getNavLinks = () => {
+    if (viewMode === 'filmmaking') {
+      return [
+        { name: 'Overview', href: '#home' },
+        { name: 'Craft', href: '#pillars' },
+        { 
+          name: 'Films', 
+          href: '#projects',
+          hasDropdown: true,
+          subItems: getSubItems()
+        },
+        { name: 'Timeline', href: '#timeline' },
+        { name: 'Press', href: '#certifications' },
+        { name: 'Journal', href: '#feed' },
+      ];
+    }
+
+    return [
+      { name: 'Overview', href: '#home' },
+      { name: 'Pillars', href: '#pillars' },
+      { 
+        name: 'Projects', 
+        href: '#projects',
+        hasDropdown: true,
+        subItems: getSubItems()
+      },
+      { name: 'Releases', href: '#releases' },
+      { name: 'Timeline', href: '#timeline' },
+      { name: 'Credentials', href: '#certifications' },
+      { name: 'Journal', href: '#feed' },
+    ];
+  };
+
+  const navLinks = getNavLinks();
 
   return (
     <header className="fixed top-3.5 md:top-5 left-1/2 -translate-x-1/2 w-[92%] max-w-5xl z-50 transform-gpu">
