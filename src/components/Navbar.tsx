@@ -72,7 +72,6 @@ export default function Navbar({ viewMode, setViewMode }: NavbarProps) {
       { name: 'Releases', href: '#releases' },
       { name: 'Timeline', href: '#timeline' },
       { name: 'Credentials', href: '#certifications' },
-      { name: 'Journal', href: '#feed' },
     ];
   };
 
