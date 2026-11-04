@@ -311,147 +311,7 @@ export default function Projects({ viewMode }: ProjectsProps) {
   const flagshipProjects: Project[] = [flagshipProject, vnisharProject];
 
   const aiProjects: Project[] = [
-    {
-      title: "ArCV",
-      isMajor: true,
-      category: "Local-First Systems & Sovereign NLP",
-      tech: "Next.js 15 (App Router), React 19, TypeScript, Tailwind CSS, Dexie.js (IndexedDB), BYOK Groq AI (Llama 3.3), PWA",
-      image: "/images/arcv.png",
-      desc: "An independent, 100% local-first career intelligence platform and sovereign document craftsmanship engine. Built with Next.js 15 and Dexie.js to dismantle predatory subscription paywalls and candidate telemetry trackers. Features 12 millimeter-accurate vector ATS templates, an in-browser deterministic NLP scoring pipeline (Google XYZ formula), BYOK Groq AI (Llama 3.3 70B/8B), and air-gapped offline PWA capability with $0 recurring cloud costs.",
-      link: "https://ar-cv.vercel.app/",
-      role: "Creator & Lead Platform Architect",
-      year: "2026",
-      tagline: "Local-First Career Architecture & Sovereign Document Intelligence",
-      coreVision: "Born out of frustration with predatory SaaS resume builders that hold career credentials behind recurring paywalls and track candidates across third-party telemetry databases, ArCV re-architects career documentation from first principles: zero cloud database dependencies, 100% on-device privacy, millimeter-accurate A4 vector print fidelity, and deterministic client-side ATS scoring.",
-      metrics: [
-        { label: "0 KB Cloud Telemetry", desc: "100% on-device privacy; zero personal career data or resume logs transmitted to remote backends." },
-        { label: "$0.00 / mo Server Cost", desc: "Pure client-side Dexie.js IndexedDB architecture with reactive hooks eliminating recurring database bills." },
-        { label: "100% Air-Gapped Offline", desc: "Progressive Web App with complete offline writing guide and local natural language scoring." },
-        { label: "12 Editorial ATS Layouts", desc: "Millimeter-accurate 210mm × 297mm vector print fidelity strictly calibrated with @media print CSS rules." }
-      ],
-      techStack: [
-        { name: "Next.js 15 & React 19", desc: "Modern App Router architecture featuring static page pre-rendering, instantaneous routing, and zero runtime layout shifts." },
-        { name: "Dexie.js (Client-Side IndexedDB)", desc: "Enterprise-grade reactive database layer managing multi-resume workspaces, version snapshots, job descriptions, and ATS audit reports on-device." },
-        { name: "Client-Side NLP & ATS Tokenizer", desc: "In-browser natural language processing extracting n-grams, identifying missing domain competencies, and scoring bullet points via the Google XYZ formula." },
-        { name: "BYOK Sovereign Groq AI", desc: "Optional zero-telemetry LLM copilot (Llama 3.3 70B & 8B) with local client-side key storage and offline writing guide fallback." },
-        { name: "Vector Print Media Engine", desc: "Advanced @media print CSS rules enforcing millimeter-precise A4 pagination (210mm × 297mm) with break-inside: avoid typography protection." },
-        { name: "Progressive Web App (PWA)", desc: "Service Worker offline caching, Day & Night monogram icon suites, phone-first bottom thumb action dock, and auto-scaling A4 preview containers." }
-      ],
-      features: [
-        { title: "1. 100% Local-First IndexedDB Persistence ($0 Server Cost)", desc: "Built on Dexie.js and client-side IndexedDB with reactive hooks (dexie-react-hooks). Resumes, version snapshots, job descriptions, and ATS audit reports live entirely on the user's hardware. Enables .arcv structured JSON backups with instant disaster recovery." },
-        { title: "2. 12 Vector-Calibrated Editorial ATS Templates", desc: "Engineered 12 typographical layouts blending Apple Newsroom, Financial Times, and NYT broadsheet standards with Swiss modernist grids. Calibrated with @media print CSS (210mm × 297mm) to guarantee zero awkward page splits and 100% vector-sharp PDFs." },
-        { title: "3. Deterministic Client-Side ATS NLP Engine", desc: "Implemented an in-browser natural language processing pipeline that tokenizes job postings, extracts n-grams, evaluates critical missing competencies, and scores bullet points against the Google XYZ formula (Accomplished [X] as measured by [Y], by doing [Z])." },
-        { title: "4. Bring-Your-Own-Key (BYOK) Sovereign AI Copilot", desc: "Equipped with optional Groq API integration (Llama 3.3 70B & 8B). API keys are stored exclusively in the browser's localStorage and communicated directly over HTTPS, supplemented by an exhaustive offline writing guide." },
-        { title: "5. PWA & Mobile-First Responsive Ergonomics", desc: "Integrated Service Worker offline caching, Web App Manifest with Day & Night monogram icon suites, a phone-first bottom thumb action dock, swipeable section selectors, and auto-scaling A4 preview containers." },
-        { title: "6. Zero-Data-Leak Privacy Architecture", desc: "Eliminates the cloud paywall trap and surveillance databases. High-leverage candidate data (salaries, phone numbers, patents, milestones) remains sovereign on your physical machine." }
-      ],
-      links: [
-        { label: "Live Platform", url: "https://ar-cv.vercel.app/" }
-      ]
-    },
-    {
-      title: "SaveAlly.",
-      isMajor: true,
-      category: "Full-Stack / PWA / AI / Local-First",
-      tech: "React, TypeScript, Vite, Tailwind CSS, IndexedDB, PWA / Service Workers, Node.js, Groq AI",
-      image: "/images/saveally.png",
-      desc: "SaveAlly. is an elegant, privacy-first personal memory for the internet that allows users to save articles, products, videos, recipes, and ideas without accounts or central tracking. Engineered as an installable PWA acting as an Android Web Share Target with client-side Service Worker request interception, local-first IndexedDB persistence, a custom serverless metadata extraction pipeline (zero third-party CORS proxies), and BYOK Groq AI natural language search with dynamic multi-model discovery.",
-      link: "https://saveally.vercel.app",
-      role: "Creator & Full-Stack Architect",
-      tagline: "Privacy-first personal memory for the internet with Android Web Share Target PWA & Groq AI",
-      coreVision: "SaveAlly. is designed as an uncompromising privacy-first personal knowledge vault. By uniting the Android Web Share Target API with client-side Service Worker request interception, local IndexedDB persistence, a serverless OpenGraph metadata extraction pipeline, and BYOK Groq AI semantic natural language search, SaveAlly. delivers an effortless capture experience with 100% data sovereignty.",
-      metrics: [
-        { label: "100% Local Privacy", desc: "Zero accounts or tracking; all bookmarks and collections persist on-device via IndexedDB." },
-        { label: "Android Share Target", desc: "Saves links directly from any mobile app via the Android native share sheet." },
-        { label: "Zero 3rd-Party Proxies", desc: "Custom serverless OpenGraph extraction pipeline with smart heuristic fallbacks." },
-        { label: "BYOK Groq AI", desc: "Semantic natural language search, dynamic model discovery, and smart auto-tagging." }
-      ],
-      techStack: [
-        { name: "React, TypeScript & Vite", desc: "High-performance reactive frontend with strictly typed contracts and instantaneous state hydration." },
-        { name: "PWA & Service Worker Share Target", desc: "Android Web Share Target manifest with client-side Service Worker request interception for 1-tap saving from any app." },
-        { name: "IndexedDB Local-First Persistence", desc: "Enterprise-grade client-side key-value database storing all items, custom collections, and search indexes on-device." },
-        { name: "Node.js Serverless Metadata Pipeline", desc: "Custom serverless extraction pipeline capturing OpenGraph titles, descriptions, favicons, and hero images without third-party CORS proxies." },
-        { name: "Groq Cloud AI (BYOK Multi-Model)", desc: "Natural language semantic querying, smart content auto-tagging, and dynamic multi-model catalog discovery." },
-        { name: "Tailwind CSS Design System", desc: "Warm editorial aesthetic with warm paper palettes, fluid responsive grids, and clean visual cards." }
-      ],
-      features: [
-        { title: "Android Web Share Target & Service Worker", desc: "Install as a PWA on Android to save links from any browser or social app directly through the native system share sheet." },
-        { title: "100% Local-First Privacy & IndexedDB", desc: "All saves, collections, notes, and metadata reside exclusively on your physical device with zero central telemetry or tracking." },
-        { title: "BYOK Groq AI Natural Language Search", desc: "Ask questions or query saves using everyday language (e.g. 'find design articles from last week') powered by ultra-fast Groq LLM inference." },
-        { title: "Custom Serverless Metadata Extraction", desc: "Extracts rich OpenGraph previews, site icons, and summaries directly with zero third-party proxy privacy leaks." },
-        { title: "1-Click JSON Portability & Duplicate Cleaner", desc: "Full JSON backup import/export capabilities paired with automated URL normalization and duplicate link detection." }
-      ],
-      links: [
-        { label: "Live Platform", url: "https://saveally.vercel.app" }
-      ]
-    },
-    {
-      title: "ArType",
-      isMajor: true,
-      category: "AI Android Assistant",
-      tech: "Kotlin, Jetpack Compose, Material 3, Groq API, Android Accessibility Service",
-      image: "/images/artype.png",
-      desc: "A lightweight AI-powered Android writing assistant that works alongside any existing keyboard instead of replacing it. Using Android Accessibility Services, a floating overlay, and Groq AI, ArType enables multilingual voice typing, AI text improvement, smart replies, and text rewriting.",
-      github: "https://github.com/aryansingh0777raghav/ArType",
-      tagline: "AI Writing Assistant for Every Keyboard",
-      coreVision: "ArType is a privacy-first Android application built with Kotlin and Jetpack Compose. Instead of replacing the user's keyboard, it acts as an intelligent AI layer over existing keyboards such as Gboard, Samsung Keyboard, and SwiftKey. It combines Android Accessibility Services, multilingual speech recognition, and Groq AI to deliver fast, secure, and context-aware writing assistance across all apps.",
-      techStack: [
-        { name: "Kotlin 2.0 & Jetpack Compose", desc: "Powers the premium Material 3 user interface with responsive layouts and fluid animations." },
-        { name: "Android Accessibility Service", desc: "Integrates deep system-level overlays and text detection to inject and rewrite text in active fields." },
-        { name: "Groq Cloud API", desc: "Leverages fast LLM inference to provide instant voice typing transcription and context-aware rewriting." },
-        { name: "SpeechRecognizer", desc: "Handles bilingual/multilingual voice input for English, Hindi, and Hinglish with automatic punctuation." },
-        { name: "EncryptedSharedPreferences", desc: "Secures user-provided Groq API keys locally using Android Keystore hardware encryption." }
-      ],
-      features: [
-        { title: "Floating AI Bubble Overlay", desc: "Displays an intuitive floating shortcut bubble when text input fields gain focus." },
-        { title: "Multilingual Voice Typing", desc: "Dictate naturally in English, Hindi, or Hinglish with automatic punctuation formatting." },
-        { title: "Smart Contextual Replies", desc: "Generates three relevant, situation-specific reply suggestions based on active text context." },
-        { title: "Seven Versatile Rewrite Modes", desc: "Fix Grammar, Professional, Friendly, Formal, Casual, Shorter, and Longer rewrite modes." },
-        { title: "Bring Your Own API Key (BYOK)", desc: "Direct client-to-API communication with Groq without intermediate servers, keeping data private." }
-      ],
-      links: [
-        { label: "Source Code", url: "https://github.com/aryansingh0777raghav/ArType" },
-        { label: "Download APK", url: "https://github.com/aryansingh0777raghav/ArType/releases" }
-      ]
-    },
-    {
-      title: "ArBattery",
-      isMajor: true,
-      category: "Android Application / IoT & Hardware Integration",
-      tech: "Kotlin 1.9+, Jetpack Compose, Material 3, Bluetooth GATT, Ktor Server, Room DB, Glance",
-      image: "/images/arbattery.png",
-      desc: "Universal device battery monitor and local telemetry hub for Android. Enables real-time battery and charging status monitoring across smartwatches, secondary tablets, and accessories from a single central smartphone dashboard. Engineered on strict local-first and privacy-first principles using Bluetooth Low Energy (BLE GATT) and encrypted local Wi-Fi with zero cloud dependencies.",
-      github: "https://github.com/aryansingh0777raghav/ArBattery",
-      tagline: "Universal Device Battery Monitor & Local Telemetry Hub",
-      coreVision: "ArBattery is a native Android utility ecosystem created to solve multi-device battery fragmentation: monitoring the battery levels and charging states of nearby smartwatches, secondary tablets, and accessories from a single central smartphone dashboard. The application is engineered on strict local-first and privacy-first principles: no user accounts, registration, or logins required; zero cloud servers or telemetry collection; and all hardware communication occurring directly over Bluetooth Low Energy (BLE) or encrypted local Wi-Fi with genuine hardware telemetry.",
-      metrics: [
-        { label: "100% Local-First", desc: "Zero cloud servers or remote tracking; all telemetry stays on-device over BLE and encrypted local LAN." },
-        { label: "14 Decoupled Modules", desc: "Clean modular Gradle architecture separating Hub (:app), Companion (:companion), Core drivers, and Feature layers." },
-        { label: "0x180F GATT Standard", desc: "Direct Bluetooth SIG Battery Service discovery and live characteristic telemetry with built-in diagnostic tools." },
-        { label: "3 Glance Widgets", desc: "Battery-conservative home screen widgets (2x1, 4x2, 4x3) powered by Jetpack Glance and WorkManager sync." }
-      ],
-      techStack: [
-        { name: "Kotlin 1.9+ & Jetpack Compose", desc: "Powers the declarative UI with Material 3 styling and custom Samsung One UI inspired design components." },
-        { name: "Bluetooth Low Energy & GATT", desc: "Native BluetoothLeScanner and BluetoothGatt callback pipelines auto-connecting to UUID 0x180F Battery Services and 0x2A19 level characteristics." },
-        { name: "Embedded Ktor Server & Client", desc: "High-performance local HTTP server (port 8443) enabling authenticated QR code & 6-digit numeric PIN companion pairing." },
-        { name: "Cellular CLAT / RFC 7335 Filter", desc: "Custom network interface filter in NetworkUtils isolating genuine local Wi-Fi subnets from mobile carrier 192.0.0.x interfaces." },
-        { name: "Room Database & DataStore", desc: "Local-first persistence for device registrations, telemetry history logs, and configurable low-battery alert thresholds." },
-        { name: "Jetpack Glance & WorkManager", desc: "Multi-size Android home screen widgets (2x1, 4x2, 4x3) updated via battery-efficient periodic background workers." }
-      ],
-      features: [
-        { title: "1. 14-Module Decoupled Architecture", desc: "Modular architecture separating Hub (:app), Tablet Companion (:companion), Core infrastructure (:core:bluetooth, :core:network, :core:database, :core:common, :core:designsystem, :core:device), and Feature modules (:feature:dashboard, :feature:discovery, :feature:pairing, :feature:device_details, :feature:history, :feature:settings, :widget)." },
-        { title: "2. BLE GATT Battery Service & Diagnostic Tool", desc: "Native BluetoothLeScanner and BluetoothGatt pipelines auto-reading standard SIG Battery Service (UUID 0x180F) and Level Characteristic (UUID 0x2A19), plus deep GATT diagnostics tested with wearables like Hammer Ace." },
-        { title: "3. Local Wi-Fi Pairing with RFC 7335 Carrier Filtering", desc: "Embedded Ktor server (port 8443) on primary phone with QR/PIN pairing. Solved cellular interface routing bugs by engineering custom CLAT (RFC 7335 / rmnet) filtering to prioritize real Wi-Fi LAN subnets." },
-        { title: "4. Multi-Form Factor Jetpack Glance Widgets", desc: "Native Android home screen widgets in Compact (2x1), Multi-device (4x2), and Detailed (4x3) layouts with WorkManager periodic sync to conserve device battery." },
-        { title: "5. Local Historical Analytics & Threshold Alerts", desc: "Stores battery discharge curves and charging cycle timestamps in local Room DB with background notifications when any paired device drops below configurable thresholds." },
-        { title: "6. Multi-Platform Hardware Compatibility", desc: "Tested and verified across Samsung Galaxy A36 5G (Hub), Samsung Galaxy Tab A 8.0 (Companion), Hammer Ace Smartwatch (BLE GATT), and Windows 11 desktop nodes." }
-      ],
-      links: [
-        { label: "GitHub Repository", url: "https://github.com/aryansingh0777raghav/ArBattery" },
-        { label: "Hub & Companion Source", url: "https://github.com/aryansingh0777raghav/ArBattery" }
-      ]
-    },
-    {
+{
       title: "VOLTAR",
       isMajor: true,
       category: "Native Android • Battery Diagnostics • Systems Engineering",
@@ -492,7 +352,147 @@ export default function Projects({ viewMode }: ProjectsProps) {
         { label: "Technical Whitepaper / Architecture", url: "https://github.com/aryansingh0777raghav/VOLTAR#readme" }
       ]
     },
-    {
+{
+      title: "ArCV",
+      isMajor: true,
+      category: "Local-First Systems & Sovereign NLP",
+      tech: "Next.js 15 (App Router), React 19, TypeScript, Tailwind CSS, Dexie.js (IndexedDB), BYOK Groq AI (Llama 3.3), PWA",
+      image: "/images/arcv.png",
+      desc: "An independent, 100% local-first career intelligence platform and sovereign document craftsmanship engine. Built with Next.js 15 and Dexie.js to dismantle predatory subscription paywalls and candidate telemetry trackers. Features 12 millimeter-accurate vector ATS templates, an in-browser deterministic NLP scoring pipeline (Google XYZ formula), BYOK Groq AI (Llama 3.3 70B/8B), and air-gapped offline PWA capability with $0 recurring cloud costs.",
+      link: "https://ar-cv.vercel.app/",
+      role: "Creator & Lead Platform Architect",
+      year: "2026",
+      tagline: "Local-First Career Architecture & Sovereign Document Intelligence",
+      coreVision: "Born out of frustration with predatory SaaS resume builders that hold career credentials behind recurring paywalls and track candidates across third-party telemetry databases, ArCV re-architects career documentation from first principles: zero cloud database dependencies, 100% on-device privacy, millimeter-accurate A4 vector print fidelity, and deterministic client-side ATS scoring.",
+      metrics: [
+        { label: "0 KB Cloud Telemetry", desc: "100% on-device privacy; zero personal career data or resume logs transmitted to remote backends." },
+        { label: "$0.00 / mo Server Cost", desc: "Pure client-side Dexie.js IndexedDB architecture with reactive hooks eliminating recurring database bills." },
+        { label: "100% Air-Gapped Offline", desc: "Progressive Web App with complete offline writing guide and local natural language scoring." },
+        { label: "12 Editorial ATS Layouts", desc: "Millimeter-accurate 210mm × 297mm vector print fidelity strictly calibrated with @media print CSS rules." }
+      ],
+      techStack: [
+        { name: "Next.js 15 & React 19", desc: "Modern App Router architecture featuring static page pre-rendering, instantaneous routing, and zero runtime layout shifts." },
+        { name: "Dexie.js (Client-Side IndexedDB)", desc: "Enterprise-grade reactive database layer managing multi-resume workspaces, version snapshots, job descriptions, and ATS audit reports on-device." },
+        { name: "Client-Side NLP & ATS Tokenizer", desc: "In-browser natural language processing extracting n-grams, identifying missing domain competencies, and scoring bullet points via the Google XYZ formula." },
+        { name: "BYOK Sovereign Groq AI", desc: "Optional zero-telemetry LLM copilot (Llama 3.3 70B & 8B) with local client-side key storage and offline writing guide fallback." },
+        { name: "Vector Print Media Engine", desc: "Advanced @media print CSS rules enforcing millimeter-precise A4 pagination (210mm × 297mm) with break-inside: avoid typography protection." },
+        { name: "Progressive Web App (PWA)", desc: "Service Worker offline caching, Day & Night monogram icon suites, phone-first bottom thumb action dock, and auto-scaling A4 preview containers." }
+      ],
+      features: [
+        { title: "1. 100% Local-First IndexedDB Persistence ($0 Server Cost)", desc: "Built on Dexie.js and client-side IndexedDB with reactive hooks (dexie-react-hooks). Resumes, version snapshots, job descriptions, and ATS audit reports live entirely on the user's hardware. Enables .arcv structured JSON backups with instant disaster recovery." },
+        { title: "2. 12 Vector-Calibrated Editorial ATS Templates", desc: "Engineered 12 typographical layouts blending Apple Newsroom, Financial Times, and NYT broadsheet standards with Swiss modernist grids. Calibrated with @media print CSS (210mm × 297mm) to guarantee zero awkward page splits and 100% vector-sharp PDFs." },
+        { title: "3. Deterministic Client-Side ATS NLP Engine", desc: "Implemented an in-browser natural language processing pipeline that tokenizes job postings, extracts n-grams, evaluates critical missing competencies, and scores bullet points against the Google XYZ formula (Accomplished [X] as measured by [Y], by doing [Z])." },
+        { title: "4. Bring-Your-Own-Key (BYOK) Sovereign AI Copilot", desc: "Equipped with optional Groq API integration (Llama 3.3 70B & 8B). API keys are stored exclusively in the browser's localStorage and communicated directly over HTTPS, supplemented by an exhaustive offline writing guide." },
+        { title: "5. PWA & Mobile-First Responsive Ergonomics", desc: "Integrated Service Worker offline caching, Web App Manifest with Day & Night monogram icon suites, a phone-first bottom thumb action dock, swipeable section selectors, and auto-scaling A4 preview containers." },
+        { title: "6. Zero-Data-Leak Privacy Architecture", desc: "Eliminates the cloud paywall trap and surveillance databases. High-leverage candidate data (salaries, phone numbers, patents, milestones) remains sovereign on your physical machine." }
+      ],
+      links: [
+        { label: "Live Platform", url: "https://ar-cv.vercel.app/" }
+      ]
+    },
+{
+      title: "ArBattery",
+      isMajor: true,
+      category: "Android Application / IoT & Hardware Integration",
+      tech: "Kotlin 1.9+, Jetpack Compose, Material 3, Bluetooth GATT, Ktor Server, Room DB, Glance",
+      image: "/images/arbattery.png",
+      desc: "Universal device battery monitor and local telemetry hub for Android. Enables real-time battery and charging status monitoring across smartwatches, secondary tablets, and accessories from a single central smartphone dashboard. Engineered on strict local-first and privacy-first principles using Bluetooth Low Energy (BLE GATT) and encrypted local Wi-Fi with zero cloud dependencies.",
+      github: "https://github.com/aryansingh0777raghav/ArBattery",
+      tagline: "Universal Device Battery Monitor & Local Telemetry Hub",
+      coreVision: "ArBattery is a native Android utility ecosystem created to solve multi-device battery fragmentation: monitoring the battery levels and charging states of nearby smartwatches, secondary tablets, and accessories from a single central smartphone dashboard. The application is engineered on strict local-first and privacy-first principles: no user accounts, registration, or logins required; zero cloud servers or telemetry collection; and all hardware communication occurring directly over Bluetooth Low Energy (BLE) or encrypted local Wi-Fi with genuine hardware telemetry.",
+      metrics: [
+        { label: "100% Local-First", desc: "Zero cloud servers or remote tracking; all telemetry stays on-device over BLE and encrypted local LAN." },
+        { label: "14 Decoupled Modules", desc: "Clean modular Gradle architecture separating Hub (:app), Companion (:companion), Core drivers, and Feature layers." },
+        { label: "0x180F GATT Standard", desc: "Direct Bluetooth SIG Battery Service discovery and live characteristic telemetry with built-in diagnostic tools." },
+        { label: "3 Glance Widgets", desc: "Battery-conservative home screen widgets (2x1, 4x2, 4x3) powered by Jetpack Glance and WorkManager sync." }
+      ],
+      techStack: [
+        { name: "Kotlin 1.9+ & Jetpack Compose", desc: "Powers the declarative UI with Material 3 styling and custom Samsung One UI inspired design components." },
+        { name: "Bluetooth Low Energy & GATT", desc: "Native BluetoothLeScanner and BluetoothGatt callback pipelines auto-connecting to UUID 0x180F Battery Services and 0x2A19 level characteristics." },
+        { name: "Embedded Ktor Server & Client", desc: "High-performance local HTTP server (port 8443) enabling authenticated QR code & 6-digit numeric PIN companion pairing." },
+        { name: "Cellular CLAT / RFC 7335 Filter", desc: "Custom network interface filter in NetworkUtils isolating genuine local Wi-Fi subnets from mobile carrier 192.0.0.x interfaces." },
+        { name: "Room Database & DataStore", desc: "Local-first persistence for device registrations, telemetry history logs, and configurable low-battery alert thresholds." },
+        { name: "Jetpack Glance & WorkManager", desc: "Multi-size Android home screen widgets (2x1, 4x2, 4x3) updated via battery-efficient periodic background workers." }
+      ],
+      features: [
+        { title: "1. 14-Module Decoupled Architecture", desc: "Modular architecture separating Hub (:app), Tablet Companion (:companion), Core infrastructure (:core:bluetooth, :core:network, :core:database, :core:common, :core:designsystem, :core:device), and Feature modules (:feature:dashboard, :feature:discovery, :feature:pairing, :feature:device_details, :feature:history, :feature:settings, :widget)." },
+        { title: "2. BLE GATT Battery Service & Diagnostic Tool", desc: "Native BluetoothLeScanner and BluetoothGatt pipelines auto-reading standard SIG Battery Service (UUID 0x180F) and Level Characteristic (UUID 0x2A19), plus deep GATT diagnostics tested with wearables like Hammer Ace." },
+        { title: "3. Local Wi-Fi Pairing with RFC 7335 Carrier Filtering", desc: "Embedded Ktor server (port 8443) on primary phone with QR/PIN pairing. Solved cellular interface routing bugs by engineering custom CLAT (RFC 7335 / rmnet) filtering to prioritize real Wi-Fi LAN subnets." },
+        { title: "4. Multi-Form Factor Jetpack Glance Widgets", desc: "Native Android home screen widgets in Compact (2x1), Multi-device (4x2), and Detailed (4x3) layouts with WorkManager periodic sync to conserve device battery." },
+        { title: "5. Local Historical Analytics & Threshold Alerts", desc: "Stores battery discharge curves and charging cycle timestamps in local Room DB with background notifications when any paired device drops below configurable thresholds." },
+        { title: "6. Multi-Platform Hardware Compatibility", desc: "Tested and verified across Samsung Galaxy A36 5G (Hub), Samsung Galaxy Tab A 8.0 (Companion), Hammer Ace Smartwatch (BLE GATT), and Windows 11 desktop nodes." }
+      ],
+      links: [
+        { label: "GitHub Repository", url: "https://github.com/aryansingh0777raghav/ArBattery" },
+        { label: "Hub & Companion Source", url: "https://github.com/aryansingh0777raghav/ArBattery" }
+      ]
+    },
+{
+      title: "ArType",
+      isMajor: true,
+      category: "AI Android Assistant",
+      tech: "Kotlin, Jetpack Compose, Material 3, Groq API, Android Accessibility Service",
+      image: "/images/artype.png",
+      desc: "A lightweight AI-powered Android writing assistant that works alongside any existing keyboard instead of replacing it. Using Android Accessibility Services, a floating overlay, and Groq AI, ArType enables multilingual voice typing, AI text improvement, smart replies, and text rewriting.",
+      github: "https://github.com/aryansingh0777raghav/ArType",
+      tagline: "AI Writing Assistant for Every Keyboard",
+      coreVision: "ArType is a privacy-first Android application built with Kotlin and Jetpack Compose. Instead of replacing the user's keyboard, it acts as an intelligent AI layer over existing keyboards such as Gboard, Samsung Keyboard, and SwiftKey. It combines Android Accessibility Services, multilingual speech recognition, and Groq AI to deliver fast, secure, and context-aware writing assistance across all apps.",
+      techStack: [
+        { name: "Kotlin 2.0 & Jetpack Compose", desc: "Powers the premium Material 3 user interface with responsive layouts and fluid animations." },
+        { name: "Android Accessibility Service", desc: "Integrates deep system-level overlays and text detection to inject and rewrite text in active fields." },
+        { name: "Groq Cloud API", desc: "Leverages fast LLM inference to provide instant voice typing transcription and context-aware rewriting." },
+        { name: "SpeechRecognizer", desc: "Handles bilingual/multilingual voice input for English, Hindi, and Hinglish with automatic punctuation." },
+        { name: "EncryptedSharedPreferences", desc: "Secures user-provided Groq API keys locally using Android Keystore hardware encryption." }
+      ],
+      features: [
+        { title: "Floating AI Bubble Overlay", desc: "Displays an intuitive floating shortcut bubble when text input fields gain focus." },
+        { title: "Multilingual Voice Typing", desc: "Dictate naturally in English, Hindi, or Hinglish with automatic punctuation formatting." },
+        { title: "Smart Contextual Replies", desc: "Generates three relevant, situation-specific reply suggestions based on active text context." },
+        { title: "Seven Versatile Rewrite Modes", desc: "Fix Grammar, Professional, Friendly, Formal, Casual, Shorter, and Longer rewrite modes." },
+        { title: "Bring Your Own API Key (BYOK)", desc: "Direct client-to-API communication with Groq without intermediate servers, keeping data private." }
+      ],
+      links: [
+        { label: "Source Code", url: "https://github.com/aryansingh0777raghav/ArType" },
+        { label: "Download APK", url: "https://github.com/aryansingh0777raghav/ArType/releases" }
+      ]
+    },
+{
+      title: "SaveAlly.",
+      isMajor: true,
+      category: "Full-Stack / PWA / AI / Local-First",
+      tech: "React, TypeScript, Vite, Tailwind CSS, IndexedDB, PWA / Service Workers, Node.js, Groq AI",
+      image: "/images/saveally.png",
+      desc: "SaveAlly. is an elegant, privacy-first personal memory for the internet that allows users to save articles, products, videos, recipes, and ideas without accounts or central tracking. Engineered as an installable PWA acting as an Android Web Share Target with client-side Service Worker request interception, local-first IndexedDB persistence, a custom serverless metadata extraction pipeline (zero third-party CORS proxies), and BYOK Groq AI natural language search with dynamic multi-model discovery.",
+      link: "https://saveally.vercel.app",
+      role: "Creator & Full-Stack Architect",
+      tagline: "Privacy-first personal memory for the internet with Android Web Share Target PWA & Groq AI",
+      coreVision: "SaveAlly. is designed as an uncompromising privacy-first personal knowledge vault. By uniting the Android Web Share Target API with client-side Service Worker request interception, local IndexedDB persistence, a serverless OpenGraph metadata extraction pipeline, and BYOK Groq AI semantic natural language search, SaveAlly. delivers an effortless capture experience with 100% data sovereignty.",
+      metrics: [
+        { label: "100% Local Privacy", desc: "Zero accounts or tracking; all bookmarks and collections persist on-device via IndexedDB." },
+        { label: "Android Share Target", desc: "Saves links directly from any mobile app via the Android native share sheet." },
+        { label: "Zero 3rd-Party Proxies", desc: "Custom serverless OpenGraph extraction pipeline with smart heuristic fallbacks." },
+        { label: "BYOK Groq AI", desc: "Semantic natural language search, dynamic model discovery, and smart auto-tagging." }
+      ],
+      techStack: [
+        { name: "React, TypeScript & Vite", desc: "High-performance reactive frontend with strictly typed contracts and instantaneous state hydration." },
+        { name: "PWA & Service Worker Share Target", desc: "Android Web Share Target manifest with client-side Service Worker request interception for 1-tap saving from any app." },
+        { name: "IndexedDB Local-First Persistence", desc: "Enterprise-grade client-side key-value database storing all items, custom collections, and search indexes on-device." },
+        { name: "Node.js Serverless Metadata Pipeline", desc: "Custom serverless extraction pipeline capturing OpenGraph titles, descriptions, favicons, and hero images without third-party CORS proxies." },
+        { name: "Groq Cloud AI (BYOK Multi-Model)", desc: "Natural language semantic querying, smart content auto-tagging, and dynamic multi-model catalog discovery." },
+        { name: "Tailwind CSS Design System", desc: "Warm editorial aesthetic with warm paper palettes, fluid responsive grids, and clean visual cards." }
+      ],
+      features: [
+        { title: "Android Web Share Target & Service Worker", desc: "Install as a PWA on Android to save links from any browser or social app directly through the native system share sheet." },
+        { title: "100% Local-First Privacy & IndexedDB", desc: "All saves, collections, notes, and metadata reside exclusively on your physical device with zero central telemetry or tracking." },
+        { title: "BYOK Groq AI Natural Language Search", desc: "Ask questions or query saves using everyday language (e.g. 'find design articles from last week') powered by ultra-fast Groq LLM inference." },
+        { title: "Custom Serverless Metadata Extraction", desc: "Extracts rich OpenGraph previews, site icons, and summaries directly with zero third-party proxy privacy leaks." },
+        { title: "1-Click JSON Portability & Duplicate Cleaner", desc: "Full JSON backup import/export capabilities paired with automated URL normalization and duplicate link detection." }
+      ],
+      links: [
+        { label: "Live Platform", url: "https://saveally.vercel.app" }
+      ]
+    },
+{
       title: "ArVerse OS",
       isMajor: true,
       category: "Web OS & Virtual Environment",
@@ -519,34 +519,7 @@ export default function Projects({ viewMode }: ProjectsProps) {
         { label: "Walkthrough", url: "https://github.com/aryansingh0777raghav/ArVerse-OS#readme" }
       ]
     },
-    {
-      title: "ArFt (Frontend Sandbox)",
-      isMajor: true,
-      category: "AI Code Editor & Sandbox",
-      tech: "React, Vite, Groq API, Monaco Editor, JSZip, IndexedDB, Native Filesystem API",
-      image: "/images/ArFt.png",
-      desc: "A browser-based AI frontend development IDE and playground featuring a virtual file system (VFS), Monaco editor, multi-device live preview, local IndexedDB persistence, file directory importing via Native Filesystem APIs, and an integrated AI website builder.",
-      github: "https://github.com/aryansingh0777raghav/ArFt",
-      tagline: "The AI-Powered Frontend Sandbox.",
-      coreVision: "ArFt is a browser-based AI frontend development IDE and playground featuring a virtual file system (VFS), Monaco code editor integration, responsive multi-device preview, local IndexedDB persistence, file directory importing via Native Filesystem APIs, and an integrated AI agent (powered by Groq Llama models).",
-      techStack: [
-        { name: "React (Vite)", desc: "Interactive frontend sandbox dashboard and device preview control." },
-        { name: "Monaco Code Editor", desc: "Tabbed programming workspace with live syntax highlighting and auto-formatting." },
-        { name: "Groq Cloud API", desc: "Uses Llama-3.3-70b-versatile for code generation, explanation modes, and real-time refactoring." },
-        { name: "Native Filesystem API", desc: "Allows importing entire local folder hierarchies via window.showDirectoryPicker()." }
-      ],
-      features: [
-        { title: "AI Website Builder", desc: "Instantly generates complete frontend landing pages from natural language prompts using Groq Llama-3.3-70b." },
-        { title: "Interactive Live Preview", desc: "Sandbox that renders changes in real time with desktop, tablet, and mobile viewport controls." },
-        { title: "Directory Import", desc: "Bypasses browser sandboxing to open, load, and edit entire local folder hierarchies." },
-        { title: "IndexedDB Workspace", desc: "Automatically saves and loads projects locally to allow offline work across browser sessions." }
-      ],
-      links: [
-        { label: "Source Code", url: "https://github.com/aryansingh0777raghav/ArFt" },
-        { label: "Walkthrough", url: "https://github.com/aryansingh0777raghav/ArFt#readme" }
-      ]
-    },
-    {
+{
       title: "ArLip (AI Shorts Generator)",
       isMajor: true,
       category: "AI Media Automation",
@@ -573,7 +546,34 @@ export default function Projects({ viewMode }: ProjectsProps) {
         { label: "Walkthrough", url: "https://github.com/aryansingh0777raghav/ArLip#readme" }
       ]
     },
-    {
+{
+      title: "ArFt (Frontend Sandbox)",
+      isMajor: true,
+      category: "AI Code Editor & Sandbox",
+      tech: "React, Vite, Groq API, Monaco Editor, JSZip, IndexedDB, Native Filesystem API",
+      image: "/images/ArFt.png",
+      desc: "A browser-based AI frontend development IDE and playground featuring a virtual file system (VFS), Monaco editor, multi-device live preview, local IndexedDB persistence, file directory importing via Native Filesystem APIs, and an integrated AI website builder.",
+      github: "https://github.com/aryansingh0777raghav/ArFt",
+      tagline: "The AI-Powered Frontend Sandbox.",
+      coreVision: "ArFt is a browser-based AI frontend development IDE and playground featuring a virtual file system (VFS), Monaco code editor integration, responsive multi-device preview, local IndexedDB persistence, file directory importing via Native Filesystem APIs, and an integrated AI agent (powered by Groq Llama models).",
+      techStack: [
+        { name: "React (Vite)", desc: "Interactive frontend sandbox dashboard and device preview control." },
+        { name: "Monaco Code Editor", desc: "Tabbed programming workspace with live syntax highlighting and auto-formatting." },
+        { name: "Groq Cloud API", desc: "Uses Llama-3.3-70b-versatile for code generation, explanation modes, and real-time refactoring." },
+        { name: "Native Filesystem API", desc: "Allows importing entire local folder hierarchies via window.showDirectoryPicker()." }
+      ],
+      features: [
+        { title: "AI Website Builder", desc: "Instantly generates complete frontend landing pages from natural language prompts using Groq Llama-3.3-70b." },
+        { title: "Interactive Live Preview", desc: "Sandbox that renders changes in real time with desktop, tablet, and mobile viewport controls." },
+        { title: "Directory Import", desc: "Bypasses browser sandboxing to open, load, and edit entire local folder hierarchies." },
+        { title: "IndexedDB Workspace", desc: "Automatically saves and loads projects locally to allow offline work across browser sessions." }
+      ],
+      links: [
+        { label: "Source Code", url: "https://github.com/aryansingh0777raghav/ArFt" },
+        { label: "Walkthrough", url: "https://github.com/aryansingh0777raghav/ArFt#readme" }
+      ]
+    },
+{
       title: "ArCh (Aryan Search Engine)",
       isMajor: true,
       category: "Perplexity-Style AI Engine",
@@ -601,7 +601,7 @@ export default function Projects({ viewMode }: ProjectsProps) {
         { label: "Walkthrough", url: "https://github.com/aryansingh0777raghav/ArCh#readme" }
       ]
     },
-    {
+{
       title: "Solexplain AI",
       isMajor: false,
       category: "Web3 Transaction Parser",
@@ -625,7 +625,7 @@ export default function Projects({ viewMode }: ProjectsProps) {
         { label: "Source Code", url: "https://github.com/aryansingh0777raghav/solexplain-ai" }
       ]
     },
-    {
+{
       title: "Personal AI Voice Assistant",
       isMajor: false,
       category: "Desktop Automation & Voice AI",
