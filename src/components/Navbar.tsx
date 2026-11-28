@@ -19,6 +19,7 @@ export default function Navbar({ viewMode, setViewMode }: NavbarProps) {
         { name: 'VOLTAR (Battery Platform)', href: '#projects' },
         { name: 'ArKTest Beta (Flagship)', href: '#projects' },
         { name: 'ArCV (Resume Intelligence)', href: '#projects' },
+        { name: 'ArPose. (AI Pose Director)', href: '#projects' },
         { name: 'CarHari (Automotive)', href: '#projects' },
         { name: 'VnishAr (Realtime)', href: '#projects' },
         { name: 'ArBattery (IoT Hub)', href: '#projects' },
@@ -37,6 +38,7 @@ export default function Navbar({ viewMode, setViewMode }: NavbarProps) {
       { name: 'VOLTAR (Battery Platform)', href: '#projects' },
       { name: 'ArKTest Beta (Flagship)', href: '#projects' },
       { name: 'ArCV (Resume Intelligence)', href: '#projects' },
+      { name: 'ArPose. (AI Pose Director)', href: '#projects' },
       { name: 'CarHari (Automotive)', href: '#projects' },
       { name: 'VnishAr (Realtime)', href: '#projects' },
       { name: 'The Night of Life (Film)', href: '#projects' }

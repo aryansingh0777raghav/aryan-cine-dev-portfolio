@@ -391,6 +391,45 @@ export default function Projects({ viewMode }: ProjectsProps) {
       ]
     },
 {
+      title: "ArPose.",
+      isMajor: true,
+      category: "AI Computer Vision & Photography PWA",
+      tech: "Next.js 14 (App Router), React 18, TypeScript, Tailwind CSS, Framer Motion, WebRTC Camera, IndexedDB, BYOK Vision AI, PWA",
+      image: "/images/arpose.jpg",
+      desc: "AI-powered photography companion and monochrome pose discovery PWA engineered for smartphone creators. Features 51 curated editorial poses with step-by-step body geometry, a live WebRTC viewfinder with translucent pose ghost overlays and gyroscope horizon tilt, a client-side HTML5 Canvas computer vision pixel analyzer, IndexedDB Studio Roll capture storage, and optional BYOK multimodal Vision AI (Groq Llama 4 Vision, Gemini, GPT-4o) with 100% offline fallback.",
+      github: "https://github.com/aryansingh0777raghav/ArPose",
+      role: "Creator & Lead Platform Architect (Aryan Singh)",
+      year: "2026",
+      tagline: "Every Pose Has a Story. — AI-Powered Photography & Pose Discovery PWA",
+      coreVision: "ArPose. was architected to eliminate smartphone photography awkwardness without paywalls, accounts, or cloud lock-in. Designed around a high-contrast monochrome editorial system, it unites 51 curated pose blueprints, a live WebRTC viewfinder with translucent reference ghost alignment, deterministic Canvas pixel computer vision, and optional Bring-Your-Own-Key (BYOK) multimodal AI direction—while running 100% offline via IndexedDB and Service Worker caching.",
+      metrics: [
+        { label: "51+ Curated Poses", desc: "Editorial monochrome library across 12+ categories with step-by-step posture, hand, and camera angle cues." },
+        { label: "Live WebRTC Ghosting", desc: "Real-time translucent reference overlay with opacity, scale (0.6x–1.4x), mirror flip, and horizon tilt." },
+        { label: "Dual Vision Pipeline", desc: "Optional BYOK Vision AI (Groq Llama 4 / Gemini / GPT-4o) paired with an offline Canvas pixel analyzer." },
+        { label: "100% Local-First PWA", desc: "IndexedDB Studio Roll captures, custom collections, JSON backup portability, and zero telemetry." }
+      ],
+      techStack: [
+        { name: "Next.js 14 & TypeScript", desc: "Strict-mode App Router architecture delivering instant navigation, responsive layouts, and API route orchestration (/api/analyze-pose)." },
+        { name: "WebRTC Camera & Pose Ghosting", desc: "Direct navigator.mediaDevices.getUserMedia viewfinder with front/back camera switching, torch, EV trim (0.75x–1.30x), Rule of Thirds/Golden Ratio grids, and dual Color + B&W capture." },
+        { name: "BYOK Multimodal Vision AI", desc: "Supports Groq (Llama 4 Scout/Maverick 17B Vision, Qwen 3.8 27B), OpenAI (GPT-4o), Google Gemini (3.8/2.5/2.0 Flash), and custom endpoints with localStorage-only keys." },
+        { name: "Offline Canvas Pixel Vision", desc: "Client-side 128×128 Rec. 709 pixel analysis engine inspecting luminance, lighting direction, contrast std-dev, framing, and subject center-of-mass." },
+        { name: "IndexedDB Studio Roll & Storage", desc: "Custom arpose_studio_db IndexedDB store bypassing the 5MB localStorage ceiling for high-resolution Color & B&W captures, plus JSON export/import." },
+        { name: "Procedural Web Audio & PWA", desc: "Zero-asset Web Audio API shutter & countdown synthesis paired with Service Worker stale-while-revalidate caching and 4 PWA home shortcuts." }
+      ],
+      features: [
+        { title: "1. 51-Pose Monochrome Discovery Library", desc: "Filterable editorial catalog spanning Men & Women categories (Casual, Streetwear, Formal, Traditional, Portrait, Mirror Selfie, Couple, etc.) with difficulty tiers, Pose of the Day spotlight, and Ctrl+K global command search." },
+        { title: "2. Live WebRTC Viewfinder & Translucent Ghost Overlay", desc: "Align poses in real time using a translucent reference overlay with adjustable opacity, 0.6x–1.4x scaling, horizontal mirror flip, gyroscope horizon tilt indicator, countdown timers, and collapsible coaching cues." },
+        { title: "3. Attach Custom Pose (+ AI Reverse-Engineering)", desc: "Upload any reference image from your device to reverse-engineer posture, hand placement, lens height, and lighting into step-by-step instructions via BYOK Vision AI or offline Canvas pixel analysis." },
+        { title: "4. AI Photography Director & Photo Vision Critique", desc: "On-demand outfit/setting pose direction and post-shoot Studio Roll critique scoring body alignment, headroom framing, and lighting contrast—all 100% functional offline or enhanced with BYOK Vision LLMs." },
+        { title: "5. IndexedDB Studio Roll & Collections Portability", desc: "Dual-save Color and high-contrast monochrome B&W captures into local IndexedDB Studio Roll with JPG export, Web Share, custom pose collections, and full .json library backup/restore." },
+        { title: "6. Zero-Telemetry Privacy & Installable PWA", desc: "Zero mandatory accounts or tracking databases; BYOK API keys never leave localStorage except directly to the selected model endpoint, backed by Service Worker offline resilience." }
+      ],
+      links: [
+        { label: "GitHub Repository", url: "https://github.com/aryansingh0777raghav/ArPose" },
+        { label: "Architecture & README", url: "https://github.com/aryansingh0777raghav/ArPose#readme" }
+      ]
+    },
+{
       title: "ArBattery",
       isMajor: true,
       category: "Android Application / IoT & Hardware Integration",
