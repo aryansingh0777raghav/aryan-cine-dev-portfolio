@@ -195,7 +195,7 @@ export default function About({ viewMode }: AboutProps) {
                   {activePersona === 'unified' ? (
                     <motion.img 
                       key="unified-img"
-                      src="/images/aryan-unified.png" 
+                      src="/images/aryan-unified.jpg" 
                       alt="Aryan Singh - Dual-Threat Software Engineer & Independent Film Director" 
                       title="Aryan Singh - Unified Vision"
                       loading="eager"
